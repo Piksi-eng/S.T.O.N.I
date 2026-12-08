@@ -1,0 +1,12 @@
+# Live app data: player password hashes, names, stats
+data.json
+data.*.json
+data.bak.json
+
+# User-uploaded photos/stickers
+uploads/
+
+# Runtime
+server.log
+__pycache__/
+*.pyc
